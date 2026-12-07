@@ -55,7 +55,7 @@ Ocean Tap（`ocean-tap/`）・車窓（`shasou/`）の姉妹のつもりで作�
 python -m http.server 8000
 ```
 
-iPhone のホーム画面に置いて全画面で使うには、どこかに公開する必要があります（Ocean Tap と同じく GitHub Pages が手軽）。このフォルダは git リポジトリですが、まだどこにも公開していません。
+公開先：https://niko12-coder.github.io/samon/ （GitHub Pages。リポジトリは `niko12-coder/samon`）。iPhone の Safari で開き、共有ボタンから「ホーム画面に追加」すると全画面で使えます。
 
 ## 改造のヒント
 
